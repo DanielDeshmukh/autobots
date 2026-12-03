@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T01:54:05.697764",
-  "total": 30,
+  "fetched_at": "2026-12-03T06:50:31.044820",
+  "total": 31,
   "by_category": {
     "other": [
       "bigcode/starcoder2-15b",
@@ -21,6 +21,7 @@
       "nvidia/riva-translate-4b-instruct-v2",
       "poolside/laguna-xs-2.1",
       "stepfun-ai/step-5-preview",
+      "thinkingmachines/inkling-2-small",
       "z-ai/glm-5.3-flash"
     ],
     "text-generation": [
@@ -92,6 +93,9 @@
     ],
     "stepfun-ai": [
       "stepfun-ai/step-5-preview"
+    ],
+    "thinkingmachines": [
+      "thinkingmachines/inkling-2-small"
     ],
     "z-ai": [
       "z-ai/glm-5.3-flash"
@@ -269,6 +273,12 @@
     "stepfun-ai/step-5-preview": {
       "id": "stepfun-ai/step-5-preview",
       "publisher": "stepfun-ai",
+      "category": "other",
+      "created": 735790403
+    },
+    "thinkingmachines/inkling-2-small": {
+      "id": "thinkingmachines/inkling-2-small",
+      "publisher": "thinkingmachines",
       "category": "other",
       "created": 735790403
     },
