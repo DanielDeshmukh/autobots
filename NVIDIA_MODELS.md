@@ -1,6 +1,6 @@
 # NVIDIA NIM Models — Auto-Updated Catalog
 
-Fetched: 2026-12-04T14:36:42.309369 | Total: 31 models
+Fetched: 2026-12-05T15:26:50.784815 | Total: 31 models
 
 ---
 
