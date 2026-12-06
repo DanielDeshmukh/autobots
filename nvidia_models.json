@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T15:26:50.784815",
-  "total": 31,
+  "fetched_at": "2026-12-06T15:29:07.418002",
+  "total": 32,
   "by_category": {
     "other": [
       "bigcode/starcoder2-15b",
@@ -19,6 +19,7 @@
       "nvidia/nv-embedqa-mistral-7b-v2",
       "nvidia/nvclip",
       "nvidia/riva-translate-4b-instruct-v2",
+      "perplexity-ai/pplx-decider-v1.3",
       "poolside/laguna-xs-2.1",
       "stepfun-ai/step-5-preview",
       "thinkingmachines/inkling-2-small",
@@ -84,6 +85,9 @@
       "nvidia/nv-embedqa-mistral-7b-v2",
       "nvidia/nvclip",
       "nvidia/riva-translate-4b-instruct-v2"
+    ],
+    "perplexity-ai": [
+      "perplexity-ai/pplx-decider-v1.3"
     ],
     "poolside": [
       "poolside/laguna-xs-2.1"
@@ -255,6 +259,12 @@
     "nvidia/riva-translate-4b-instruct-v2": {
       "id": "nvidia/riva-translate-4b-instruct-v2",
       "publisher": "nvidia",
+      "category": "other",
+      "created": 735790403
+    },
+    "perplexity-ai/pplx-decider-v1.3": {
+      "id": "perplexity-ai/pplx-decider-v1.3",
+      "publisher": "perplexity-ai",
       "category": "other",
       "created": 735790403
     },
