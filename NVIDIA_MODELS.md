@@ -1,6 +1,6 @@
 # NVIDIA NIM Models — Auto-Updated Catalog
 
-Fetched: 2026-12-08T17:59:26.737742 | Total: 32 models
+Fetched: 2026-12-09T20:27:44.200979 | Total: 33 models
 
 ---
 
@@ -12,7 +12,7 @@ Fetched: 2026-12-08T17:59:26.737742 | Total: 32 models
 - `nvidia/llama-3.2-nv-embedqa-1b-v1` (nvidia)
 - `snowflake/arctic-embed-l` (snowflake)
 
-### Other (21)
+### Other (22)
 
 - `bigcode/starcoder2-15b` (bigcode)
 - `fastino/gliner2-pii` (fastino)
@@ -33,6 +33,7 @@ Fetched: 2026-12-08T17:59:26.737742 | Total: 32 models
 - `perplexity-ai/pplx-decider-v1.3` (perplexity-ai)
 - `poolside/laguna-xs-2.1` (poolside)
 - `stepfun-ai/step-5-preview` (stepfun-ai)
+- `thinkingmachines/inkling-2-mini` (thinkingmachines)
 - `thinkingmachines/inkling-2-small` (thinkingmachines)
 - `z-ai/glm-5.3-flash` (z-ai)
 
@@ -118,8 +119,9 @@ Fetched: 2026-12-08T17:59:26.737742 | Total: 32 models
 
 - `stepfun-ai/step-5-preview` [other]
 
-### thinkingmachines (1)
+### thinkingmachines (2)
 
+- `thinkingmachines/inkling-2-mini` [other]
 - `thinkingmachines/inkling-2-small` [other]
 
 ### z-ai (1)

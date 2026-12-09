@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T17:59:26.737742",
-  "total": 32,
+  "fetched_at": "2026-12-09T20:27:44.200979",
+  "total": 33,
   "by_category": {
     "other": [
       "bigcode/starcoder2-15b",
@@ -22,6 +22,7 @@
       "perplexity-ai/pplx-decider-v1.3",
       "poolside/laguna-xs-2.1",
       "stepfun-ai/step-5-preview",
+      "thinkingmachines/inkling-2-mini",
       "thinkingmachines/inkling-2-small",
       "z-ai/glm-5.3-flash"
     ],
@@ -99,6 +100,7 @@
       "stepfun-ai/step-5-preview"
     ],
     "thinkingmachines": [
+      "thinkingmachines/inkling-2-mini",
       "thinkingmachines/inkling-2-small"
     ],
     "z-ai": [
@@ -283,6 +285,12 @@
     "stepfun-ai/step-5-preview": {
       "id": "stepfun-ai/step-5-preview",
       "publisher": "stepfun-ai",
+      "category": "other",
+      "created": 735790403
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "id": "thinkingmachines/inkling-2-mini",
+      "publisher": "thinkingmachines",
       "category": "other",
       "created": 735790403
     },
