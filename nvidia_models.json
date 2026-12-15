@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T21:13:08.206244",
-  "total": 33,
+  "fetched_at": "2026-12-15T01:14:56.521212",
+  "total": 34,
   "by_category": {
     "other": [
       "bigcode/starcoder2-15b",
@@ -21,6 +21,7 @@
       "nvidia/riva-translate-4b-instruct-v2",
       "perplexity-ai/pplx-decider-v1.3",
       "poolside/laguna-xs-2.1",
+      "qwen/qwen4-35b-a3b",
       "stepfun-ai/step-5-preview",
       "thinkingmachines/inkling-2-mini",
       "thinkingmachines/inkling-2-small",
@@ -92,6 +93,9 @@
     ],
     "poolside": [
       "poolside/laguna-xs-2.1"
+    ],
+    "qwen": [
+      "qwen/qwen4-35b-a3b"
     ],
     "snowflake": [
       "snowflake/arctic-embed-l"
@@ -273,6 +277,12 @@
     "poolside/laguna-xs-2.1": {
       "id": "poolside/laguna-xs-2.1",
       "publisher": "poolside",
+      "category": "other",
+      "created": 735790403
+    },
+    "qwen/qwen4-35b-a3b": {
+      "id": "qwen/qwen4-35b-a3b",
+      "publisher": "qwen",
       "category": "other",
       "created": 735790403
     },
