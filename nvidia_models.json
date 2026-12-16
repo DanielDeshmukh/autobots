@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-15T01:14:56.521212",
-  "total": 34,
+  "fetched_at": "2026-12-16T02:08:24.936920",
+  "total": 33,
   "by_category": {
     "other": [
       "bigcode/starcoder2-15b",
       "fastino/gliner2-pii",
       "minimaxai/minimax-m3.1-flash",
-      "mistralai/mistral-large-4-1t-a52b",
       "moonshotai/kimi-k3.1-pro",
       "nvidia/ising-calibration-1.5-31b",
       "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "nvidia/nemotron-3.5-bolt-e4b",
+      "nvidia/nemotron-3.5-decision-8b",
       "nvidia/nemotron-3.5-embed-1b",
       "nvidia/nemotron-3.5-embed-8b",
       "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -43,8 +43,7 @@
     ],
     "safety": [
       "nvidia/llama-3.1-nemoguard-8b-topic-control",
-      "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
-      "nvidia/nemotron-3.5-content-safety"
+      "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
     ]
   },
   "by_publisher": {
@@ -61,9 +60,6 @@
     "minimaxai": [
       "minimaxai/minimax-m3.1-flash"
     ],
-    "mistralai": [
-      "mistralai/mistral-large-4-1t-a52b"
-    ],
     "moonshotai": [
       "moonshotai/kimi-k3.1-pro"
     ],
@@ -79,7 +75,7 @@
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "nvidia/nemotron-3-ultra-550b-a55b",
       "nvidia/nemotron-3.5-bolt-e4b",
-      "nvidia/nemotron-3.5-content-safety",
+      "nvidia/nemotron-3.5-decision-8b",
       "nvidia/nemotron-3.5-embed-1b",
       "nvidia/nemotron-3.5-embed-8b",
       "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -139,12 +135,6 @@
     "minimaxai/minimax-m3.1-flash": {
       "id": "minimaxai/minimax-m3.1-flash",
       "publisher": "minimaxai",
-      "category": "other",
-      "created": 735790403
-    },
-    "mistralai/mistral-large-4-1t-a52b": {
-      "id": "mistralai/mistral-large-4-1t-a52b",
-      "publisher": "mistralai",
       "category": "other",
       "created": 735790403
     },
@@ -220,10 +210,10 @@
       "category": "other",
       "created": 735790403
     },
-    "nvidia/nemotron-3.5-content-safety": {
-      "id": "nvidia/nemotron-3.5-content-safety",
+    "nvidia/nemotron-3.5-decision-8b": {
+      "id": "nvidia/nemotron-3.5-decision-8b",
       "publisher": "nvidia",
-      "category": "safety",
+      "category": "other",
       "created": 735790403
     },
     "nvidia/nemotron-3.5-embed-1b": {
